@@ -1,0 +1,630 @@
+{
+  "hash": "9c434c6a79a0502f",
+  "t": {
+    "fm.section": {
+      "hi": "राष्ट्रीय/अंतरिक्ष और विज्ञान",
+      "en": "National / Space & Science",
+      "ur": "قومی/خلائی اور سائنس"
+    },
+    "fm.kicker": {
+      "hi": "\"इसरो · वर्ष समाप्ति समीक्षा 2026 · नाविक · स्पाडेक्स · गगनयान · 200-टोन इंजन · आत्मनिर्भर भारत\"",
+      "en": "\"ISRO · Year End Review 2026 · NavIC · SpaDeX · Gaganyaan · 200-Tonne Engine · Aatmanirbhar Bharat\"",
+      "ur": "\"اسرو · سال کے اختتام کا جائزہ 2026 · نیویک · اسپا ڈیکس · گگن یان · 200 ٹن انجن · آتم نربھر بھارت\""
+    },
+    "fm.byline": {
+      "hi": "अंतरिक्ष संवाददाता",
+      "en": "Space Correspondent",
+      "ur": "خلائی نامہ نگار"
+    },
+    "fm.location": {
+      "hi": "नई दिल्ली/बेंगलुरु/श्रीहरिकोटा",
+      "en": "New Delhi / Bengaluru / Sriharikota",
+      "ur": "نئی دہلی/بنگلورو/سری ہری کوٹا"
+    },
+    "fm.headline": {
+      "hi": "भारत का 2026 अंतरिक्ष वर्षः नाविक ने बहाल किया, स्पाडेक्स डॉकिंग हासिल की, 200 टन के इंजन का परीक्षण किया, गगनयान उन्नत हुआ",
+      "en": "\"India's 2026 space year: NavIC restored, SpaDeX docking achieved, 200-tonne engine tested, Gaganyaan advanced\"",
+      "ur": "ہندوستان کا 2026 خلائی سال: نیویک بحال ہوا، اسپا ڈیکس ڈاکنگ حاصل ہوئی، 200 ٹن کے انجن کا تجربہ کیا گیا، گگن یان ایڈوانسڈ ہوا۔"
+    },
+    "fm.subdeck": {
+      "hi": "\"प्रेस सूचना ब्यूरो की वर्ष समाप्ति समीक्षा 2026 में बताया गया है कि यह भारतीय अंतरिक्ष अनुसंधान संगठन के छह दशक के इतिहास में सबसे अधिक परिचालन के परिणामस्वरूप वर्षों में से एक रहा है। चार परिचालन एनएवीआईसी उपग्रह अब भारत की बहाल और मजबूत स्वतंत्र स्थिति और नौवहन क्षमता को स्थापित करते हैं। भारी उपग्रह प्रक्षेपण और उन्नत अंतरिक्ष मिशनों का समर्थन करने के लिए 200 टन के एक शक्तिशाली थ्रस्ट रॉकेट इंजन का सफलतापूर्वक परीक्षण किया गया है। भारत दुनिया का केवल चौथा देश बन गया है-संयुक्त राज्य अमेरिका, रूस और चीन के बाद-जिसने स्पेसडेक्स मिशन के माध्यम से अंतरिक्ष में दो अंतरिक्ष यानों की सफल स्वायत्त डॉकिंग का प्रदर्शन किया है। भारतीय अंतरिक्ष अनुसंधान संगठन ने 118 प्रौद्योगिकी हस्तांतरण समझौतों के माध्यम से भारतीय उद्योगों को 83 स्वदेशी तकनीकों को हस्तांतरित किया है, जिससे स्वदेशी अंतरिक्ष-औद्योगिक पारिस्थितिकी तंत्र को परिचालन रूप से गहरा किया गया है। और तीन प्रमुख गगनयान अंतरिक्ष यान प्रणाली परीक्षण सफलतापूर्वक पूरे किए गए हैं, जो भारत को अपने पहले स्वदेशी चालक दल के कक्षीय मिशन के करीब ले गए हैं। भारत के मिट्टी के निर्माण कार्यक्रम के लिए एक रणनीतिक, संप्रभु, भारतीय अंतरिक्ष की कक्षा में एक जगह बनाने की क्षमता, एक जगह की गहराई तक, भारत के मिट्टी के स्कोर को दर्शाता है।",
+      "en": "\"The Press Information Bureau's Year End Review 2026 captures what has been one of the most operationally consequential years in ISRO's six-decade history. Four operational NavIC satellites now anchor India's restored and strengthened independent positioning and navigation capability. A powerful 200-tonne thrust rocket engine has been successfully tested to support heavier satellite launches and advanced space missions. India has become only the fourth country in the world — after the United States, Russia and China — to demonstrate successful autonomous docking of two spacecraft in space, through the SpaDeX mission. ISRO has transferred 83 indigenous technologies to Indian industries through 118 technology transfer agreements, operationally deepening the indigenous space-industrial ecosystem. And three major Gaganyaan spacecraft system tests have been successfully completed, taking India visibly closer to its first indigenous crewed orbital mission. The 2026 scorecard captures everything India's space programme has been building toward: sovereign capability, strategic autonomy, industrial depth, and the readiness to place an Indian in orbit on an Indian rocket from Indian soil.\"",
+      "ur": "پریس انفارمیشن بیورو کا سال کے آخر کا جائزہ 2026 اس بات کو ظاہر کرتا ہے جو اسرو کی چھ دہائی کی تاریخ میں سب سے زیادہ عملی طور پر نتیجہ خیز سالوں میں سے ایک رہا ہے۔ چار آپریشنل نیویک سیٹلائٹ اب ہندوستان کی بحال شدہ اور مضبوط آزاد پوزیشننگ اور نیویگیشن صلاحیت کو لنگر انداز کرتے ہیں۔ بھاری سیٹلائٹ لانچوں اور جدید خلائی مشنوں کو سپورٹ کرنے کے لیے 200 ٹن کے طاقتور تھرسٹ راکٹ انجن کا کامیابی سے تجربہ کیا گیا ہے۔ امریکہ، روس اور چین کے بعد ہندوستان دنیا کا صرف چوتھا ملک بن گیا ہے جس نے اسپا ڈیکس مشن کے ذریعے خلا میں دو خلائی جہازوں کی خود مختار ڈاکنگ کا کامیاب مظاہرہ کیا ہے۔ اسرو نے 118 ٹیکنالوجی منتقلی معاہدوں کے ذریعے 83 مقامی ٹیکنالوجیز کو ہندوستانی صنعتوں کو منتقل کیا ہے، جس سے مقامی خلائی صنعتی ماحولیاتی نظام کو عملی طور پر گہرا کیا گیا ہے۔ اور تین بڑے گگن یان خلائی جہاز کے نظام کے ٹیسٹ کامیابی کے ساتھ مکمل ہوئے ہیں، جس سے ہندوستان کو بظاہر اپنے پہلے مقامی عملے کے مدار مشن کے قریب لے جایا گیا ہے۔"
+    },
+    "b0": {
+      "hi": "अंतरिक्ष और वैज्ञानिक अनुसंधान क्षेत्र के लिए पत्र सूचना कार्यालय की वर्ष समाप्ति समीक्षा 2026 ने भारतीय अंतरिक्ष अनुसंधान संगठन के छह दशक के इतिहास में सबसे अधिक परिणामी वर्षों में से एक को परिचालन रूप से दर्ज किया है। पांच प्रमुख उपलब्धियां वर्ष को परिभाषित करती हैं। पहला, चार परिचालन एनएवीआईसी उपग्रह अब भारत की पुनर्स्थापित और मजबूत स्वतंत्र उपग्रह-आधारित स्थिति और नेविगेशन क्षमता को स्थापित करते हैं, जो परिचालन रूप से भारत की नेविगेशन संप्रभुता की पुष्टि करते हैं। दूसरा, 200 टन के शक्तिशाली थ्रस्ट रॉकेट इंजन का भारी उपग्रह प्रक्षेपण और उन्नत अंतरिक्ष मिशनों का समर्थन करने के लिए सफलतापूर्वक परीक्षण किया गया है, जो प्रणोदन चरण-परिवर्तन पारिस्थितिकी तंत्र प्रदान करता है जिस पर भारत के अगली पीढ़ी के प्रक्षेपण वाहन आराम करेंगे। तीसरा, भारत अंतरिक्ष में दो अंतरिक्ष यानों की सफल स्वायत्त डॉकिंग का प्रदर्शन करने वाला दुनिया का केवल चौथा देश बन गया है-संयुक्त राज्य अमेरिका, रूस और चीन के बाद-अंतरिक्ष डॉकिंग (स्पिक्सा) के माध्यम से अंतरिक्ष में दो अंतरिक्ष यानों की सफलतापूर्वक स्वायत्त डॉकिंग का प्रदर्शन करने के लिए। चौथा, भारतीय अंतरिक्ष अनुसंधान संगठन ने सफलतापूर्वक 118 स्वदेशी अंतरिक्ष अनुसंधान क्षमता को हस्तांतरित किया है, भारतीय अंतरिक्ष अनुसंधान संगठन (इसरो) ने 118 वें प्रमुख स्वदेशी उद्योग को हस्तांतरित किया है, जो सार्वजनिक रूप से तीन वाणिज्यिक",
+      "en": "The Press Information Bureau's Year End Review 2026 for the space and scientific research sector has captured what has operationally been one of the most consequential years in the Indian Space Research Organisation's six-decade history. Five headline achievements define the year. First, four operational NavIC satellites now anchor India's restored and strengthened independent satellite-based positioning and navigation capability, operationally confirming India's navigation sovereignty. Second, a powerful 200-tonne thrust rocket engine has been successfully tested to support heavier satellite launches and advanced space missions, delivering the propulsion step-change that India's next-generation launch vehicles will rest on. Third, India has become only the fourth country in the world — after the United States, Russia and China — to demonstrate successful autonomous docking of two spacecraft in space, through the Space Docking Experiment (SpaDeX) mission. Fourth, ISRO has transferred 83 indigenous technologies to Indian industries through 118 technology transfer agreements, operationally deepening the indigenous Indian space-industrial ecosystem and converting ISRO's publicly-funded research investments into commercial-sector capability for Indian industry. Fifth, three major Gaganyaan spacecraft system tests have been successfully completed, operationally advancing India visibly closer to its first indigenous crewed orbital mission. Each of these achievements would, in isolation, be a landmark year for any national space agency. Delivered together across a single calendar year, they capture the operational depth, the strategic coherence, and the sustained institutional capacity that India's space programme now operationally commands.",
+      "ur": "خلائی اور سائنسی تحقیقی شعبے کے لیے پریس انفارمیشن بیورو کے سال کے اختتام کے جائزے 2026 میں اس بات کو بیان کیا گیا ہے جو عملی طور پر انڈین اسپیس ریسرچ آرگنائزیشن کی چھ دہائی کی تاریخ میں سب سے زیادہ نتیجہ خیز سالوں میں سے ایک رہا ہے۔ پانچ سرخی کامیابیاں سال کی وضاحت کرتی ہیں۔ پہلا، چار آپریشنل نیویک سیٹلائٹ اب ہندوستان کی بحال شدہ اور مضبوط آزاد سیٹلائٹ پر مبنی پوزیشننگ اور نیویگیشن کی صلاحیت کو لنگر انداز کرتے ہیں، جو آپریشنل طور پر ہندوستان کی نیویگیشن خودمختاری کی تصدیق کرتے ہیں۔ دوسرا، 200 ٹن کے طاقتور تھرسٹ راکٹ انجن کا بھاری سیٹلائٹ لانچوں اور جدید خلائی مشنوں کی حمایت کرنے کے لیے کامیابی سے تجربہ کیا گیا ہے، جس سے ہندوستان کی اگلی نسل کی لانچ گاڑیاں پروپلشن مرحلہ وار تبدیلی فراہم کریں گی۔ تیسرا، ہندوستان خلا میں دو خلائی جہازوں کی خود مختار ڈاکنگ کا کامیاب مظاہرہ کرنے والا دنیا کا صرف چوتھا ملک بن گیا ہے۔ اسپیس ڈوکنگ ایکسپیرمنٹ (سپیکس) کے ذریعے، اسرو نے کامیابی کے ساتھ 118 ملکی خلائی صنعتوں کو منتقل کیا ہے، چوتھا ہندوستانی خلائی نظام، جن میں 118 ہندوستانی خلائی صنعت کی بڑی صنعتی صلاحیتوں کو کامیابی کے ساتھ منتقل کیا گیا ہے،"
+    },
+    "b1": {
+      "hi": "नाविक-भारत की बहाल नौवहन संप्रभुता",
+      "en": "NavIC — India's restored navigation sovereignty",
+      "ur": "نیویک-ہندوستان کی بحال شدہ نیویگیشن خودمختاری"
+    },
+    "b2": {
+      "hi": "भारत की स्वतंत्र स्थिति और नौवहन क्षमता को स्थापित करने वाले चार परिचालन नाविक उपग्रह वर्ष की सबसे रणनीतिक परिणामी उपलब्धियों में से एक का प्रतिनिधित्व करते हैं। नाविक-भारतीय नक्षत्र प्रणाली के साथ नौवहन-भारत की स्वदेशी क्षेत्रीय उपग्रह नौवहन प्रणाली है, जिसे इसरो द्वारा अमेरिका द्वारा संचालित वैश्विक स्थिति प्रणाली, रूसी ग्लोनास, चीनी बीडू और यूरोपीय गैलीलियो के संप्रभु विकल्प के रूप में डिजाइन और निर्मित किया गया है। नाविक के रणनीतिक तर्क को 1999 के कारगिल संघर्ष से एक विशिष्ट संस्थागत सबक द्वारा आकार दिया गया था, जब बाहरी उपग्रह नौवहन पर भारतीय निर्भरता ने राष्ट्रीय-सुरक्षा आवश्यकता के क्षण में परिचालन बाधाएं पैदा कीं। संस्थागत प्रतिक्रिया संप्रभु भारतीय क्षमता का निर्माण करना था। नाविक परिचालन उत्तर है।",
+      "en": "The four operational NavIC satellites anchoring India's independent positioning and navigation capability represent one of the most strategically consequential achievements of the year. NavIC — the Navigation with Indian Constellation system — is India's indigenous regional satellite navigation system, designed and built by ISRO as a sovereign alternative to the US-operated Global Positioning System, the Russian GLONASS, the Chinese BeiDou, and the European Galileo. The strategic logic of NavIC was shaped by a specific institutional lesson from the 1999 Kargil conflict, when Indian reliance on external satellite navigation created operational constraints at a moment of national-security necessity. The institutional response was to build sovereign Indian capability. NavIC is the operational answer.",
+      "ur": "ہندوستان کی آزاد پوزیشننگ اور نیویگیشن کی صلاحیت کو برقرار رکھنے والے چار آپریشنل نیویک سیٹلائٹ سال کی سب سے زیادہ اسٹریٹجک نتائج میں سے ایک کی نمائندگی کرتے ہیں۔ نیویک-ہندوستانی نکشتر نظام کے ساتھ نیویگیشن-ہندوستان کا مقامی علاقائی سیٹلائٹ نیویگیشن سسٹم ہے، جسے اسرو نے امریکہ کے زیر انتظام گلوبل پوزیشننگ سسٹم، روسی گلونیس، چینی بی ڈو اور یورپی گیلیلیو کے خودمختار متبادل کے طور پر ڈیزائن اور بنایا ہے۔ نیویک کی اسٹریٹجک منطق کو 1999 کے کارگل تنازعہ سے ایک مخصوص ادارہ جاتی سبق سے تشکیل دیا گیا تھا، جب بیرونی سیٹلائٹ نیویگیشن پر ہندوستان کے انحصار نے قومی سلامتی کی ضرورت کے لمحے آپریشنل رکاوٹیں پیدا کیں۔ ادارہ جاتی ردعمل خودمختار ہندوستانی صلاحیت کی تعمیر کرنا تھا۔ نیویک آپریشنل جواب ہے۔"
+    },
+    "b3": {
+      "hi": "2026 की समीक्षा में पुष्टि की गई चार उपग्रहों की बहाली को परिचालन के संदर्भ में पढ़ने की आवश्यकता है। उपग्रह नेविगेशन प्रणालियों को अपने लक्षित कवरेज क्षेत्र में सेवा प्रदान करने के लिए परिचालन उपग्रहों के न्यूनतम समूह की आवश्यकता होती है। एनएवीआईसी का डिजाइन कवरेज भारतीय भूमि और आसपास के क्षेत्र में भारतीय सीमा से लगभग 1,500 किलोमीटर तक फैला हुआ है। चार उपग्रह परिचालन आधार की बहाली और सुदृढ़ीकरण पुष्टि करता है कि एनएवीआईसी स्थिति सेवा भारतीय उपयोगकर्ताओं-नागरिक, वाणिज्यिक और सैन्य-के लिए परिचालन कवरेज क्षेत्र में उपलब्ध है, जो कि सटीकता और विश्वसनीयता के साथ प्रणाली को देने के लिए डिज़ाइन की गई थी।",
+      "en": "The four-satellite restoration confirmed in the 2026 review deserves to be read in operational terms. Satellite navigation systems require a minimum constellation of operational satellites to deliver service across their target coverage area. NavIC's design coverage spans the Indian landmass and the surrounding region out to approximately 1,500 kilometres from the Indian border. The restoration and strengthening of the four-satellite operational base confirms that NavIC positioning service is available to Indian users — civilian, commercial, and military — across the operational coverage area with the accuracy and reliability that the system was designed to deliver.",
+      "ur": "2026 کے جائزے میں تصدیق شدہ چار سیٹلائٹ کی بحالی کو عملی لحاظ سے پڑھنے کا حق حاصل ہے۔ سیٹلائٹ نیویگیشن سسٹم کو اپنے ہدف کوریج والے علاقے میں خدمات فراہم کرنے کے لیے آپریشنل سیٹلائٹ کے کم از کم مجموعے کی ضرورت ہوتی ہے۔ نیویک کے ڈیزائن کوریج ہندوستانی زمینی حصے اور آس پاس کے علاقے میں ہندوستانی سرحد سے تقریبا 1, 500 کلومیٹر تک پھیلی ہوئی ہے۔ چار سیٹلائٹ آپریشنل بیس کی بحالی اور مضبوطی اس بات کی تصدیق کرتی ہے کہ نیویک پوزیشننگ سروس ہندوستانی صارفین-شہری، تجارتی اور فوجی-کے لیے آپریشنل کوریج والے علاقے میں اس درستگی اور وشوسنییتا کے ساتھ دستیاب ہے جو سسٹم کو فراہم کرنے کے لیے ڈیزائن کیا گیا تھا۔"
+    },
+    "b4": {
+      "hi": "सामरिक महत्व स्थिति संकेतों की तकनीकी उपलब्धता से परे है। नाविक नौवहन स्वायत्तता का प्रतिनिधित्व करता है-भारतीय स्थिति जिसे रणनीतिक तनाव की अवधि के दौरान किसी भी बाहरी शक्ति द्वारा अस्वीकार, अपमानित या भू-संरक्षित नहीं किया जा सकता है। भारतीय सशस्त्र बलों के लिए, यह स्वायत्तता परिचालन रूप से आवश्यक है। भारतीय वाणिज्यिक विमानन, भारतीय नौवहन, भारतीय सर्वेक्षण, भारतीय सटीक कृषि, भारतीय रसद, भारतीय आपातकालीन सेवाओं और व्यापक भारतीय उपयोगकर्ता आधार जो उपग्रह स्थिति पर निर्भर करता है, नाविक एक संप्रभु गिरावट प्रदान करता है जिसकी कोई बाहरी प्रणाली बराबरी नहीं कर सकती है। और स्मार्टफोन, ऑटोमोबाइल और उपभोक्ता अनुप्रयोगों में उपग्रह नेविगेशन के भारत के प्रगतिशील एकीकरण के लिए, नाविक चिपसेट अब बड़े पैमाने पर बाजार उपकरणों में एकीकृत किए जा रहे हैं जो स्थान-सक्षम डिजिटल सेवाओं का उपयोग करके प्रत्येक भारतीय नागरिक को संप्रभुता लाभ प्रदान करते हैं।",
+      "en": "The strategic significance extends beyond the technical availability of positioning signals. NavIC represents navigational autonomy — Indian positioning that cannot be denied, degraded, or geofenced by any external power during periods of strategic tension. For the Indian armed forces, this autonomy is operationally essential. For Indian commercial aviation, Indian shipping, Indian surveying, Indian precision agriculture, Indian logistics, Indian emergency services, and the broader Indian user base that depends on satellite positioning, NavIC provides a sovereign fallback that no external system can match. And for India's progressive integration of satellite navigation into smartphones, automobiles, and consumer applications, the NavIC chipsets now being integrated into mass-market devices operationally extend the sovereignty benefit to every Indian citizen using location-enabled digital services.",
+      "ur": "اسٹریٹجک اہمیت پوزیشننگ سگنلز کی تکنیکی دستیابی سے آگے بڑھ جاتی ہے۔ نیویک نیوی گیشنل خود مختاری کی نمائندگی کرتا ہے-ہندوستانی پوزیشننگ جسے اسٹریٹجک تناؤ کے دور میں کسی بیرونی طاقت سے انکار، انحطاط یا جیوفینس نہیں کیا جا سکتا۔ ہندوستانی مسلح افواج کے لیے یہ خود مختاری عملی طور پر ضروری ہے۔ ہندوستانی تجارتی ہوا بازی، ہندوستانی جہاز رانی، ہندوستانی سروے، ہندوستانی صحت سے متعلق زراعت، ہندوستانی لاجسٹکس، ہندوستانی ہنگامی خدمات، اور وسیع تر ہندوستانی صارف کی بنیاد جو سیٹلائٹ پوزیشننگ پر منحصر ہے، نیویک ایک خودمختار فال بیک فراہم کرتا ہے جس کا کوئی بیرونی نظام مقابلہ نہیں کر سکتا۔ اور اسمارٹ فونز، آٹوموبائل اور صارفین کی ایپلی کیشنز میں سیٹلائٹ نیویگیشن کے ہندوستان کے ترقی پسند انضمام کے لیے، نیویک چپ سیٹ اب بڑے پیمانے پر مارکیٹ کے آلات میں مربوط کیے جا رہے ہیں جو لوکیشن سے چلنے والی ڈیجیٹل خدمات کا استعمال کرتے ہوئے ہر ہندوستانی شہری کو خودمختاری کا فائدہ فراہم کرتے ہیں۔"
+    },
+    "b5": {
+      "hi": "200 टन का इंजन-भारत की अगली पीढ़ी के लिए प्रणोदन",
+      "en": "The 200-tonne engine — propulsion for India's next generation",
+      "ur": "200 ٹن کا انجن-ہندوستان کی اگلی نسل کے لیے پروپلشن"
+    },
+    "b6": {
+      "hi": "2026 के दौरान 200 टन के थ्रस्ट रॉकेट इंजन का सफल परीक्षण भारतीय अंतरिक्ष इतिहास में सबसे अधिक परिचालन महत्वपूर्ण प्रणोदन उपलब्धियों में से एक है। 200 टन के थ्रस्ट वर्ग में रॉकेट इंजन आधुनिक भारी-भार वाले प्रक्षेपण वाहनों की प्रणोदन रीढ़ हैं। इंजन क्षमता उच्च कक्षाओं में भारी पेलोड लॉन्च करने की क्षमता को खोलती है, पूर्ण भारतीय भूस्थैतिक संचार-उपग्रह कार्यक्रम का समर्थन करने के लिए, भारतीय अंतरिक्ष स्टेशन को आवश्यक घटकों को उठाने के लिए, और भारतीय वैज्ञानिक, रणनीतिक और वाणिज्यिक अंतरिक्ष मिशनों की अगली पीढ़ी को परिचालन रूप से समर्थन करने के लिए।",
+      "en": "The successful testing of a 200-tonne thrust rocket engine during 2026 is one of the most operationally significant propulsion achievements in Indian space history. Rocket engines in the 200-tonne thrust class are the propulsion backbone of modern heavy-lift launch vehicles. The engine capability unlocks the ability to launch heavier payloads to higher orbits, to support the full Indian geostationary communications-satellite programme, to lift the components that the Bharatiya Antariksh Station will require, and to operationally support the next generation of Indian scientific, strategic and commercial space missions.",
+      "ur": "2026 کے دوران 200 ٹن کے تھرسٹ راکٹ انجن کی کامیاب جانچ ہندوستانی خلائی تاریخ میں سب سے زیادہ عملی طور پر اہم پروپلشن کامیابیوں میں سے ایک ہے۔ 200 ٹن کے تھرسٹ کلاس میں راکٹ انجن جدید ہیوی لفٹ لانچ گاڑیوں کی پروپلشن ریڑھ کی ہڈی ہیں۔ انجن کی صلاحیت بھاری پے لوڈ کو اعلی مداروں میں لانچ کرنے کی صلاحیت کو کھولتی ہے، تاکہ مکمل ہندوستانی جیو اسٹیشنری مواصلات-سیٹلائٹ پروگرام کو سپورٹ کیا جا سکے، ان اجزاء کو اٹھایا جا سکے جن کی بھارتیہ انٹارکش اسٹیشن کو ضرورت ہوگی، اور ہندوستانی سائنسی، اسٹریٹجک اور تجارتی خلائی مشن کی اگلی نسل کو آپریشنل طور پر سپورٹ کیا جا سکے۔"
+    },
+    "b7": {
+      "hi": "200 टन के इंजन का विकास परिचालन रूप से एक व्यापक प्रणोदन रोडमैप का हिस्सा है जिसमें अर्ध-क्रायोजेनिक इंजन, उन्नत क्रायोजेनिक इंजन और अगली पीढ़ी के प्रक्षेपण वाहन (एन. जी. एल. वी.) कार्यक्रम के लिए आवश्यक प्रणोदन प्रणालियां शामिल हैं जो वर्तमान एल. वी. एम. 3 को सफल बनाएगी। इस वर्ग में प्रत्येक इंजन परीक्षण एक बहु-वर्षीय इंजीनियरिंग कार्यक्रम है जिसमें दहन स्थिरता अनुसंधान, उच्च तापमान सामग्री इंजीनियरिंग, टर्बो पंप डिजाइन, नोजल विकास और एकीकृत प्रणाली परीक्षण शामिल है जो प्रयोगशाला इंजन विकास को परिचालन रूप से उड़ान योग्य प्रणोदन में परिवर्तित करता है।",
+      "en": "The 200-tonne engine development is operationally part of a broader propulsion roadmap that includes semi-cryogenic engines, upgraded cryogenic engines, and the propulsion systems required by the Next Generation Launch Vehicle (NGLV) programme that will succeed the current LVM3. Each engine test in this class is a multi-year engineering programme — involving combustion stability research, high-temperature materials engineering, turbopump design, nozzle development, and the integrated system testing that translates laboratory engine development into operationally flight-worthy propulsion.",
+      "ur": "200 ٹن کے انجن کی ترقی عملی طور پر ایک وسیع تر پروپلشن روڈ میپ کا حصہ ہے جس میں سیمی کریوجینک انجن، اپ گریڈ شدہ کریوجینک انجن، اور نیکسٹ جنریشن لانچ وہیکل (این جی ایل وی) پروگرام کے لیے درکار پروپلشن سسٹم شامل ہیں جو موجودہ ایل وی ایم 3 کو کامیاب بنائیں گے۔ اس کلاس میں ہر انجن ٹیسٹ ایک کثیر سالہ انجینئرنگ پروگرام ہے جس میں دہن استحکام کی تحقیق، اعلی درجہ حرارت والے مواد کی انجینئرنگ، ٹربو پمپ ڈیزائن، نوزیل ڈویلپمنٹ، اور مربوط نظام کی جانچ شامل ہے جو لیبارٹری انجن کی ترقی کو آپریشنل طور پر پرواز کے قابل پروپلشن میں تبدیل کرتا ہے۔"
+    },
+    "b8": {
+      "hi": "रणनीतिक निहितार्थ पर्याप्त हैं। भारी-भार प्रणोदन क्षमता परिचालन रूप से निर्धारित करती है कि एक राष्ट्र अंतरिक्ष में क्या कर सकता है-क्या वह अपने स्वयं के भारी संचार उपग्रहों को प्रक्षेपित कर सकता है, क्या वह पृथ्वी की निचली कक्षा से परे चालक दल के मिशनों का समर्थन कर सकता है, क्या वह एक स्वदेशी अंतरिक्ष स्टेशन के मॉड्यूलर घटकों को उठा सकता है, और क्या वह बड़े पैमाने पर अंतरग्रहीय मिशनों का समर्थन कर सकता है। 200 टन का इंजन परीक्षण भारत को प्रणोदन-क्षमता की सीढ़ी पर स्पष्ट रूप से ऊपर ले जाता है।",
+      "en": "The strategic implications are substantial. Heavy-lift propulsion capability operationally determines what a nation can do in space — whether it can launch its own heavy communications satellites, whether it can support crewed missions beyond low Earth orbit, whether it can lift the modular components of an indigenous space station, and whether it can support interplanetary missions at scale. The 200-tonne engine test moves India visibly up the propulsion-capability ladder.",
+      "ur": "اسٹریٹجک مضمرات کافی ہیں۔ بھاری لفٹ پروپلشن کی صلاحیت عملی طور پر اس بات کا تعین کرتی ہے کہ کوئی قوم خلا میں کیا کر سکتی ہے-آیا وہ اپنے بھاری مواصلاتی سیٹلائٹ لانچ کر سکتی ہے، کیا وہ زمین کے نچلے مدار سے باہر عملے کے مشنوں کی حمایت کر سکتی ہے، کیا وہ مقامی خلائی اسٹیشن کے ماڈیولر اجزاء کو اٹھا سکتی ہے، اور کیا وہ بین الکلیاتی مشنوں کو پیمانے پر سپورٹ کر سکتی ہے۔ 200 ٹن کا انجن ٹیسٹ ہندوستان کو واضح طور پر پروپلشن کی صلاحیت کی سیڑھی پر لے جاتا ہے۔"
+    },
+    "b9": {
+      "hi": "स्पाडेक्स-भारत विशिष्ट डॉकिंग क्लब में शामिल हुआ",
+      "en": "SpaDeX — India enters the elite docking club",
+      "ur": "سپا ڈیکس-ہندوستان ایلیٹ ڈاکنگ کلب میں داخل ہوا"
+    },
+    "b10": {
+      "hi": "स्पेस डॉकिंग एक्सपेरिमेंट (एस. पी. ए. डी. ई. एक्स.) मिशन के माध्यम से दो अंतरिक्ष यानों की स्वायत्त डॉकिंग के भारत के सफल प्रदर्शन ने भारत को परिचालन कंपनी में डाल दिया है जो बहुत कम देशों तक पहुंच चुका है। केवल संयुक्त राज्य अमेरिका, रूस और चीन ने पहले स्वायत्त अंतरिक्ष डॉकिंग का प्रदर्शन किया था। भारत अब दुनिया का चौथा देश है जिसने परिचालन रूप से इस क्षमता को हासिल किया है।",
+      "en": "India's successful demonstration of autonomous docking of two spacecraft through the Space Docking Experiment (SpaDeX) mission places India in operational company that very few countries have reached. Only the United States, Russia and China had previously demonstrated autonomous space docking. India is now the fourth country in the world to have operationally achieved this capability.",
+      "ur": "اسپیس ڈاکنگ ایکسپیرمنٹ (ایس پی اے ڈی ایکس) مشن کے ذریعے دو خلائی جہازوں کی خود مختار ڈاکنگ کا ہندوستان کا کامیاب مظاہرہ ہندوستان کو آپریشنل کمپنی میں رکھتا ہے جس تک بہت کم ممالک پہنچ چکے ہیں۔ اس سے پہلے صرف امریکہ، روس اور چین نے خود مختار خلائی ڈاکنگ کا مظاہرہ کیا تھا۔ ہندوستان اب دنیا کا چوتھا ملک ہے جس نے آپریشنل طور پر یہ صلاحیت حاصل کی ہے۔"
+    },
+    "b11": {
+      "hi": "भारत अंतरिक्ष में आगे जो कुछ भी करना चाहता है, उसके लिए स्वायत्त डॉकिंग का महत्व परिचालन रूप से मूलभूत है। भारतीय अंतरिक्ष स्टेशन-2035 के लिए लक्षित भारत का नियोजित स्वदेशी चालक दल अंतरिक्ष स्टेशन-को कक्षा में अपने मॉड्यूलर घटकों को इकट्ठा करने और चालक दल के आवर्तन और पुनः आपूर्ति संचालन का समर्थन करने के लिए स्वायत्त डॉकिंग क्षमता की आवश्यकता होगी। भारत के नियोजित चंद्र नमूना-वापसी मिशन, चंद्रयान-4 को, आरोही मॉड्यूल को परिक्रमा वापसी वाहन से जोड़ने के लिए स्वायत्त मिलन स्थल और डॉकिंग की आवश्यकता होती है। भविष्य के भारतीय गहरे अंतरिक्ष मिशनों में ऑन-ऑर्बिट असेंबली या प्रणोदक हस्तांतरण की आवश्यकता होती है, जो संचालन क्षमता पर निर्भर करते हैं। उपग्रह सर्विसिंग मिशन-ऑर्बिटल परिसंपत्तियों के जीवनकाल को ऑन-ऑर्बिट रिफ्युलिंग, घटक प्रतिस्थापन या ऑर्बिटल समायोजन के माध्यम से बढ़ाने की उभरती वाणिज्यिक क्षमता-डॉकिंग क्षमता की आवश्यकता होती है।",
+      "en": "The significance of autonomous docking is operationally foundational for everything India intends to do next in space. The Bharatiya Antariksh Station — India's planned indigenous crewed space station targeted for 2035 — will require autonomous docking capability to assemble its modular components in orbit and to support crew rotation and resupply operations. Chandrayaan-4, India's planned lunar sample-return mission, requires autonomous rendezvous and docking to connect the ascent module with the orbiting return vehicle. Future Indian deep-space missions requiring on-orbit assembly or propellant transfer operationally depend on docking capability. Satellite servicing missions — the emerging commercial capability of extending the lifespan of orbital assets through on-orbit refuelling, component replacement, or orbital adjustment — require docking capability.",
+      "ur": "خود مختار ڈاکنگ کی اہمیت عملی طور پر اس ہر چیز کے لیے بنیادی ہے جو ہندوستان خلا میں آگے کرنا چاہتا ہے۔ بھارتیہ انٹارکش اسٹیشن-جو کہ 2035 کے لیے ہدف بنایا گیا ہندوستان کا منصوبہ بند مقامی عملہ والا خلائی اسٹیشن ہے-کو مدار میں اپنے ماڈیولر اجزاء کو جمع کرنے اور عملے کی گردش اور دوبارہ سپلائی کی کارروائیوں میں مدد کرنے کے لیے خود مختار ڈاکنگ کی صلاحیت کی ضرورت ہوگی۔ چندریان-4، ہندوستان کے منصوبہ بند قمری نمونہ واپسی مشن، کو مدار میں واپس آنے والی گاڑی کے ساتھ چڑھائی ماڈیول کو جوڑنے کے لیے خود مختار ملاقات اور ڈاکنگ کی ضرورت ہے۔ مستقبل کے ہندوستانی گہرے خلائی مشنوں میں مدار میں اسمبلی یا پروپیلنٹ کی منتقلی کی ضرورت آپریشنل طور پر ڈاکنگ کی صلاحیت پر منحصر ہے۔ سیٹلائٹ سروسنگ مشن-مدار میں ایندھن بھرنے، اجزاء کی تبدیلی، یا مدار ایڈجسٹمنٹ کے ذریعے مداری اثاثوں کی عمر کو بڑھانے کی ابھرتی ہوئی تجارتی صلاحیت-ڈاکنگ کی صلاحیت کی ضرورت ہے۔"
+    },
+    "b12": {
+      "hi": "स्पैडेक्स परिचालन रूप से दर्शाता है कि भारत ने संवेदी, प्रणोदन, नियंत्रण प्रणाली और सटीक सापेक्ष-गति इंजीनियरिंग में महारत हासिल कर ली है जिसकी स्वायत्त डॉकिंग के लिए आवश्यकता होती है। यह उपलब्धि परिचालन रूप से भारतीय अंतरिक्ष महत्वाकांक्षाओं की अगली पीढ़ी का प्रवेश द्वार है।",
+      "en": "SpaDeX operationally demonstrates that India has mastered the sensing, propulsion, control systems, and precision relative-motion engineering that autonomous docking requires. The achievement is operationally the gateway to the next generation of Indian space ambitions.",
+      "ur": "اسپا ڈیکس عملی طور پر یہ ظاہر کرتا ہے کہ ہندوستان نے سینسنگ، پروپلشن، کنٹرول سسٹم، اور صحت سے متعلق ریلیٹو موشن انجینئرنگ میں مہارت حاصل کر لی ہے جس کی خود مختار ڈاکنگ کے لیے ضرورت ہوتی ہے۔ یہ کامیابی عملی طور پر ہندوستانی خلائی عزائم کی اگلی نسل کا گیٹ وے ہے۔"
+    },
+    "b13": {
+      "hi": "118 प्रौद्योगिकी-हस्तांतरण समझौते-औद्योगिक-पारिस्थितिकी तंत्र की कहानी",
+      "en": "The 118 technology-transfer agreements — the industrial-ecosystem story",
+      "ur": "118 ٹیکنالوجی کی منتقلی کے معاہدے-صنعتی ماحولیاتی نظام کی کہانی"
+    },
+    "b14": {
+      "hi": "118 प्रौद्योगिकी-हस्तांतरण समझौते जिनके माध्यम से इसरो ने 2026 के दौरान भारतीय उद्योगों को 83 स्वदेशी प्रौद्योगिकियों को हस्तांतरित किया है, वे भारत के अंतरिक्ष क्षेत्र के विकास के सबसे परिणामी आयामों में से एक हैं। इसरो न केवल एक अंतरिक्ष-मिशन एजेंसी है। यह भारत के गहन-प्रौद्योगिकी अनुसंधान के सबसे परिणामी स्रोतों में से एक है-उन्नत सामग्री, प्रणोदन प्रणाली, इलेक्ट्रॉनिक घटक, सॉफ्टवेयर वास्तुकला, नियंत्रण प्रणाली, टेलीमेट्री, संचार, संवेदन, क्रायोजेनिक्स और दर्जनों अन्य प्रौद्योगिकी क्षेत्र जिनमें अंतरिक्ष मिशनों के लिए विकसित विशेष क्षमता का व्यापक भारतीय औद्योगिक अर्थव्यवस्था में पर्याप्त वाणिज्यिक अनुप्रयोग है।",
+      "en": "The 118 technology-transfer agreements through which ISRO has transferred 83 indigenous technologies to Indian industries during 2026 capture one of the most consequential dimensions of India's space-sector evolution. ISRO is not only a space-mission agency. It is also one of India's most consequential sources of deep-technology research — advanced materials, propulsion systems, electronic components, software architectures, control systems, telemetry, communications, sensing, cryogenics, and dozens of other technology domains in which the specialised capability developed for space missions has substantial commercial applications in the broader Indian industrial economy.",
+      "ur": "118 ٹیکنالوجی منتقلی معاہدے جن کے ذریعے اسرو نے 2026 کے دوران 83 دیسی ٹیکنالوجیز کو ہندوستانی صنعتوں کو منتقل کیا ہے، وہ ہندوستان کے خلائی شعبے کے ارتقاء کے سب سے زیادہ نتیجہ خیز پہلوؤں میں سے ایک ہے۔ اسرو نہ صرف ایک خلائی مشن ایجنسی ہے۔ یہ ہندوستان کی گہری ٹیکنالوجی کی تحقیق کے سب سے زیادہ نتیجہ خیز ذرائع میں سے ایک ہے-جدید مواد، پروپلشن سسٹم، الیکٹرانک اجزاء، سافٹ ویئر آرکیٹیکچرز، کنٹرول سسٹم، ٹیلی میٹری، مواصلات، سینسنگ، کریوجینکس، اور درجنوں دیگر ٹیکنالوجی ڈومینز جن میں خلائی مشنوں کے لیے تیار کردہ خصوصی صلاحیت کا وسیع تر ہندوستانی صنعتی معیشت میں خاطر خواہ تجارتی استعمال ہے۔"
+    },
+    "b15": {
+      "hi": "2026 के दौरान भारतीय उद्योगों को हस्तांतरित की गई 83 प्रौद्योगिकियां, भारतीय उद्योगों-सार्वजनिक क्षेत्र की इकाइयों, निजी क्षेत्र की कंपनियों और भारतीय अंतरिक्ष क्षेत्र के स्टार्टअप के बढ़ते पारिस्थितिकी तंत्र-को इंजीनियरिंग विनिर्देशों, विनिर्माण प्रक्रियाओं, परीक्षण प्रोटोकॉल और परिनियोजन ज्ञान प्राप्त होती हैं, जिन्हें अन्यथा विकसित करने के लिए दशकों के स्वतंत्र अनुसंधान की आवश्यकता होती है। 118 समझौते जिनके माध्यम से ये हस्तांतरण संरचित हैं, एक औपचारिक लाइसेंसिंग संबंध का प्रतिनिधित्व करते हैं जो भारतीय औद्योगिक स्तर पर इसरो द्वारा विकसित प्रौद्योगिकी को बढ़ाने में सहायता करते हैं।",
+      "en": "The 83 technologies transferred to Indian industries during 2026 operationally convert ISRO's publicly-funded research investment into commercial-sector capability. Indian industries — public sector units, private sector companies, and increasingly the growing ecosystem of Indian space-sector startups — receive the engineering specifications, the manufacturing processes, the testing protocols, and the deployment knowledge that would otherwise require decades of independent research to develop. The 118 agreements through which these transfers are structured represent a formal licensing relationship that supports Indian industrial scaling of ISRO-developed technology.",
+      "ur": "2026 کے دوران ہندوستانی صنعتوں کو منتقل کی گئی 83 ٹیکنالوجیز اسرو کی عوامی مالی اعانت سے چلنے والی تحقیقی سرمایہ کاری کو تجارتی شعبے کی صلاحیت میں تبدیل کرتی ہیں۔ ہندوستانی صنعتیں-پبلک سیکٹر یونٹس، نجی شعبے کی کمپنیاں، اور ہندوستانی خلائی شعبے کے اسٹارٹ اپس کے بڑھتے ہوئے ماحولیاتی نظام-انجینئرنگ کی خصوصیات، مینوفیکچرنگ کے عمل، ٹیسٹنگ پروٹوکول، اور تعیناتی کا علم حاصل کرتے ہیں جس کے لیے بصورت دیگر دہائیوں کی آزاد تحقیق کی ضرورت ہوگی۔ 118 معاہدے جن کے ذریعے یہ منتقلی تشکیل دی گئی ہے وہ ایک باضابطہ لائسنسنگ تعلقات کی نمائندگی کرتے ہیں جو اسرو کی تیار کردہ ٹیکنالوجی کی ہندوستانی صنعتی اسکیلنگ کی حمایت کرتے ہیں۔"
+    },
+    "b16": {
+      "hi": "औद्योगिक-पारिस्थितिकी तंत्र का महत्व पर्याप्त है। भारतीय अंतरिक्ष क्षेत्र के निजी खिलाड़ी-स्काईरूट एयरोस्पेस, अग्निकुल कॉसमॉस, बेलाट्रिक्स एयरोस्पेस, ध्रुव स्पेस, पिक्सेल, दिगंतरा और दर्जनों अन्य-भारतीय अंतरिक्ष नीति 2023 की रूपरेखा और भारतीय राष्ट्रीय अंतरिक्ष संवर्धन और प्राधिकरण केंद्र (आईएन-स्पेस) द्वारा प्रशासित प्राधिकरण वास्तुकला के तहत उत्तरोत्तर उभरे हैं। प्रौद्योगिकी-हस्तांतरण समझौते इन निजी खिलाड़ियों को इसरो-विकसित क्षमता के साथ परिचालन रूप से खिलाते हैं, जिससे उनके पैमाने और परिचालन की गहराई में तेजी आती है। शुद्ध अंतरिक्ष क्षेत्र से परे, रक्षा, दूरसंचार, सामग्री, इलेक्ट्रॉनिक्स और सटीक विनिर्माण में भारतीय उद्योगों को भी इसरो प्रौद्योगिकी-हस्तांतरण से लाभ होता है, जो व्यापक भारतीय विनिर्माण अर्थव्यवस्था में अंतरिक्ष कार्यक्रम के औद्योगिक-आधार प्रभाव को परिचालन रूप से विस्तारित करते हैं।",
+      "en": "The industrial-ecosystem significance is substantial. Indian space-sector private players — Skyroot Aerospace, Agnikul Cosmos, Bellatrix Aerospace, Dhruva Space, Pixxel, Digantara and dozens of others — have progressively emerged under the Indian Space Policy 2023 framework and the authorisation architecture administered by the Indian National Space Promotion and Authorisation Centre (IN-SPACe). The technology-transfer agreements operationally feed these private players with ISRO-developed capability, accelerating their scale-up and operational depth. Beyond the pure space sector, Indian industries across defence, telecommunications, materials, electronics, and precision manufacturing also benefit from ISRO technology-transfer, operationally extending the space programme's industrial-base impact across the wider Indian manufacturing economy.",
+      "ur": "صنعتی ماحولیاتی نظام کی اہمیت کافی ہے۔ ہندوستانی خلائی شعبے کے نجی کھلاڑی-اسکائیروٹ ایرو اسپیس، اگنیکل کاسموس، بیلٹریکس ایرو اسپیس، دھرووا اسپیس، پکسل، دگنتارا اور درجنوں دیگر-ہندوستانی خلائی پالیسی 2023 کے فریم ورک اور انڈین نیشنل اسپیس پروموشن اینڈ اتھورائزیشن سینٹر (IN-SPACe) کے زیر انتظام اختیار کے ڈھانچے کے تحت بتدریج ابھرے ہیں۔ ٹیکنالوجی کی منتقلی کے معاہدے عملی طور پر ان نجی کھلاڑیوں کو اسرو کی تیار کردہ صلاحیت سے آراستہ کرتے ہیں، ان کے پیمانے اور آپریشنل گہرائی کو تیز کرتے ہیں۔ خالص خلائی شعبے سے بالاتر، دفاع، ٹیلی مواصلات، مواد، الیکٹرانکس اور صحت سے متعلق مینوفیکچرنگ میں ہندوستانی صنعتوں کو بھی اسرو ٹیکنالوجی کی منتقلی سے فائدہ ہوتا ہے، جس سے وسیع تر ہندوستانی مینوفیکچرنگ معیشت میں خلائی پروگرام کے صنعتی اڈے کے اثرات کو عملی طور پر بڑھایا جاتا ہے۔"
+    },
+    "b17.title": {
+      "hi": "भारत का 2026 अंतरिक्ष वर्ष-महत्वपूर्ण संख्याएँ",
+      "en": "India's 2026 Space Year — Numbers That Matter",
+      "ur": "ہندوستان کا 2026 خلائی سال-وہ اعداد جو اہمیت رکھتے ہیں"
+    },
+    "b17.itemlbl.0": {
+      "hi": "स्रोत",
+      "en": "Source",
+      "ur": "ماخذ"
+    },
+    "b17.itemval.0": {
+      "hi": "पी. आई. बी. वर्ष समाप्ति समीक्षा 2026, भारत सरकार",
+      "en": "PIB Year End Review 2026, Government of India",
+      "ur": "پی آئی بی سال کے اختتام کا جائزہ 2026، حکومت ہند"
+    },
+    "b17.itemlbl.1": {
+      "hi": "विषय-वस्तु",
+      "en": "Theme",
+      "ur": "تھیم"
+    },
+    "b17.itemval.1": {
+      "hi": "अंतरिक्ष और वैज्ञानिक अनुसंधान में भारत की क्षमताओं को मजबूत करना",
+      "en": "Strengthening India's Capabilities in Space and Scientific Research",
+      "ur": "خلا اور سائنسی تحقیق میں ہندوستان کی صلاحیتوں کو مضبوط کرنا"
+    },
+    "b17.itemlbl.2": {
+      "hi": "--- -",
+      "en": "---",
+      "ur": "--- -"
+    },
+    "b17.itemval.2": {
+      "hi": "",
+      "en": "",
+      "ur": ""
+    },
+    "b17.itemlbl.3": {
+      "hi": "नौवहन स्वतंत्रता",
+      "en": "NAVIGATION SOVEREIGNTY",
+      "ur": "نیویگیشن سوویریٹی"
+    },
+    "b17.itemval.3": {
+      "hi": "",
+      "en": "",
+      "ur": ""
+    },
+    "b17.itemlbl.4": {
+      "hi": "परिचालन संबंधी एनएवीआईसी उपग्रह",
+      "en": "Operational NavIC satellites",
+      "ur": "آپریشنل نیویک سیٹلائٹ"
+    },
+    "b17.itemval.4": {
+      "hi": "4.",
+      "en": "4",
+      "ur": "4."
+    },
+    "b17.itemlbl.5": {
+      "hi": "सेवा",
+      "en": "Service",
+      "ur": "خدمت"
+    },
+    "b17.itemval.5": {
+      "hi": "भारतीय कवरेज क्षेत्र में स्थिति और नौवहन बहाल किया गया",
+      "en": "Restored positioning and navigation across Indian coverage area",
+      "ur": "ہندوستانی کوریج کے علاقے میں پوزیشننگ اور نیویگیشن بحال کیا گیا"
+    },
+    "b17.itemlbl.6": {
+      "hi": "सामरिक महत्व",
+      "en": "Strategic significance",
+      "ur": "اسٹریٹجک اہمیت"
+    },
+    "b17.itemval.6": {
+      "hi": "स्वतंत्र भारतीय नौवहन; बाहरी शक्तियों द्वारा अस्वीकार नहीं किया जा सकता है",
+      "en": "Independent Indian navigation; cannot be denied by external powers",
+      "ur": "آزاد ہندوستانی نیویگیشن ؛ بیرونی طاقتوں کی طرف سے انکار نہیں کیا جا سکتا"
+    },
+    "b17.itemlbl.7": {
+      "hi": "नागरिक अनुप्रयोग",
+      "en": "Civilian applications",
+      "ur": "شہری ایپلی کیشنز"
+    },
+    "b17.itemval.7": {
+      "hi": "विमानन, जहाजरानी, रसद, सर्वेक्षण, कृषि, स्मार्टफोन",
+      "en": "Aviation, shipping, logistics, surveying, agriculture, smartphones",
+      "ur": "ہوا بازی، شپنگ، لاجسٹکس، سروے، زراعت، اسمارٹ فون"
+    },
+    "b17.itemlbl.8": {
+      "hi": "सैन्य महत्व",
+      "en": "Military significance",
+      "ur": "فوجی اہمیت"
+    },
+    "b17.itemval.8": {
+      "hi": "सामरिक आकस्मिकताओं के दौरान परिचालन नौवहन स्वायत्तता",
+      "en": "Operational navigation autonomy during strategic contingencies",
+      "ur": "اسٹریٹجک ہنگامی حالات کے دوران آپریشنل نیویگیشن کی خود مختاری"
+    },
+    "b17.itemlbl.9": {
+      "hi": "--- -",
+      "en": "---",
+      "ur": "--- -"
+    },
+    "b17.itemval.9": {
+      "hi": "",
+      "en": "",
+      "ur": ""
+    },
+    "b17.itemlbl.10": {
+      "hi": "प्रगति कदम-परिवर्तन",
+      "en": "PROPULSION STEP-CHANGE",
+      "ur": "پیش رفت کا مرحلہ-تبدیلی"
+    },
+    "b17.itemval.10": {
+      "hi": "",
+      "en": "",
+      "ur": ""
+    },
+    "b17.itemlbl.11": {
+      "hi": "इंजन का जोर",
+      "en": "Engine thrust",
+      "ur": "انجن کا زور"
+    },
+    "b17.itemval.11": {
+      "hi": "200 टन का सफलतापूर्वक परीक्षण किया गया",
+      "en": "200 tonnes successfully tested",
+      "ur": "200 ٹن کی کامیابی سے جانچ کی گئی"
+    },
+    "b17.itemlbl.12": {
+      "hi": "संचालन उद्देश्य",
+      "en": "Operational purpose",
+      "ur": "عملی مقصد"
+    },
+    "b17.itemval.12": {
+      "hi": "भारी उपग्रह प्रक्षेपण, उन्नत अंतरिक्ष मिशन",
+      "en": "Heavier satellite launches, advanced space missions",
+      "ur": "بھاری سیٹلائٹ لانچ، جدید خلائی مشن"
+    },
+    "b17.itemlbl.13": {
+      "hi": "रणनीतिक प्रभाव",
+      "en": "Strategic implication",
+      "ur": "اسٹریٹجک اثر"
+    },
+    "b17.itemval.13": {
+      "hi": "एन. जी. एल. वी., बी. ए. एस., भारी-भार वाले अंतरग्रहीय अभियानों के लिए भारत की स्थिति",
+      "en": "Positions India for NGLV, BAS, heavy-lift interplanetary missions",
+      "ur": "این جی ایل وی، بی اے ایس، ہیوی لفٹ انٹرپلینیٹری مشنز کے لیے ہندوستان کی پوزیشنیں"
+    },
+    "b17.itemlbl.14": {
+      "hi": "प्रौद्योगिकी वर्ग",
+      "en": "Technology class",
+      "ur": "ٹیکنالوجی کلاس"
+    },
+    "b17.itemval.14": {
+      "hi": "प्रमुख अंतरिक्ष शक्तियों की भारी-भारोत्तोलन प्रणोदन प्रणालियों की तुलना में",
+      "en": "Comparable to heavy-lift propulsion systems of leading space powers",
+      "ur": "معروف خلائی طاقتوں کے ہیوی لفٹ پروپلشن سسٹم سے موازنہ"
+    },
+    "b17.itemlbl.15": {
+      "hi": "--- -",
+      "en": "---",
+      "ur": "--- -"
+    },
+    "b17.itemval.15": {
+      "hi": "",
+      "en": "",
+      "ur": ""
+    },
+    "b17.itemlbl.16": {
+      "hi": "द डॉकिंग माइलस्टोन",
+      "en": "THE DOCKING MILESTONE",
+      "ur": "دی ڈاکنگ میلسٹون"
+    },
+    "b17.itemval.16": {
+      "hi": "",
+      "en": "",
+      "ur": ""
+    },
+    "b17.itemlbl.17": {
+      "hi": "मिशन",
+      "en": "Mission",
+      "ur": "مشن"
+    },
+    "b17.itemval.17": {
+      "hi": "स्पाडेक्स (स्पेस डॉकिंग एक्सपेरिमेंट)",
+      "en": "SpaDeX (Space Docking Experiment)",
+      "ur": "اسپا ڈیکس (خلائی ڈاکنگ تجربہ)"
+    },
+    "b17.itemlbl.18": {
+      "hi": "उपलब्धि",
+      "en": "Achievement",
+      "ur": "کامیابی"
+    },
+    "b17.itemval.18": {
+      "hi": "अंतरिक्ष में दो अंतरिक्ष यानों की स्वायत्त डॉकिंग",
+      "en": "Autonomous docking of two spacecraft in space",
+      "ur": "خلا میں دو خلائی جہازوں کی خود مختار ڈاکنگ"
+    },
+    "b17.itemlbl.19": {
+      "hi": "भारत की स्थिति",
+      "en": "India's position",
+      "ur": "بھارت کی پوزیشن"
+    },
+    "b17.itemval.19": {
+      "hi": "विश्व स्तर पर चौथा देश (अमेरिका, रूस, चीन के बाद)",
+      "en": "4th country globally (after US, Russia, China)",
+      "ur": "عالمی سطح پر چوتھا ملک (امریکہ، روس، چین کے بعد)"
+    },
+    "b17.itemlbl.20": {
+      "hi": "के लिए परिचालन आधार",
+      "en": "Operational foundation for",
+      "ur": "آپریشنل فاؤنڈیشن"
+    },
+    "b17.itemval.20": {
+      "hi": "भारतीय अंतरिक्ष स्टेशन, चंद्रयान-4, उपग्रह सेवा",
+      "en": "Bharatiya Antariksh Station, Chandrayaan-4, satellite servicing",
+      "ur": "بھارتیہ انتریکش اسٹیشن، چندریان-4، سیٹلائٹ سروسنگ"
+    },
+    "b17.itemlbl.21": {
+      "hi": "--- -",
+      "en": "---",
+      "ur": "--- -"
+    },
+    "b17.itemval.21": {
+      "hi": "",
+      "en": "",
+      "ur": ""
+    },
+    "b17.itemlbl.22": {
+      "hi": "औद्योगिक पारिस्थितिकी आयाम",
+      "en": "THE INDUSTRIAL ECOSYSTEM DIMENSION",
+      "ur": "صنعتی ماحولیاتی جہت"
+    },
+    "b17.itemval.22": {
+      "hi": "",
+      "en": "",
+      "ur": ""
+    },
+    "b17.itemlbl.23": {
+      "hi": "प्रौद्योगिकी हस्तांतरण समझौते",
+      "en": "Technology transfer agreements",
+      "ur": "ٹیکنالوجی کی منتقلی کے معاہدے"
+    },
+    "b17.itemval.23": {
+      "hi": "118",
+      "en": "118",
+      "ur": "118"
+    },
+    "b17.itemlbl.24": {
+      "hi": "स्वदेशी प्रौद्योगिकियों का हस्तांतरण",
+      "en": "Indigenous technologies transferred",
+      "ur": "مقامی ٹیکنالوجیز منتقل کی گئیں"
+    },
+    "b17.itemval.24": {
+      "hi": "83",
+      "en": "83",
+      "ur": "83"
+    },
+    "b17.itemlbl.25": {
+      "hi": "लाभार्थी",
+      "en": "Beneficiaries",
+      "ur": "مستفید ہونے والے افراد"
+    },
+    "b17.itemval.25": {
+      "hi": "भारतीय उद्योग (सार्वजनिक क्षेत्र के उपक्रम, निजी क्षेत्र, स्टार्टअप)",
+      "en": "Indian industries (PSUs, private sector, startups)",
+      "ur": "ہندوستانی صنعتیں (پی ایس یو، نجی شعبے، اسٹارٹ اپ)"
+    },
+    "b17.itemlbl.26": {
+      "hi": "नीतिगत ढांचा",
+      "en": "Policy framework",
+      "ur": "پالیسی کا فریم ورک"
+    },
+    "b17.itemval.26": {
+      "hi": "भारतीय अंतरिक्ष नीति 2023, इन-स्पेस प्राधिकरण",
+      "en": "Indian Space Policy 2023, IN-SPACe authorisation",
+      "ur": "ہندوستانی خلائی پالیسی 2023، ان-اسپیس کی اجازت"
+    },
+    "b17.itemlbl.27": {
+      "hi": "निजी क्षेत्र के लाभार्थी",
+      "en": "Private sector beneficiaries",
+      "ur": "نجی شعبے کے مستفیدین"
+    },
+    "b17.itemval.27": {
+      "hi": "स्काईरूट, अग्निकुल, बेलाट्रिक्स, ध्रुव स्पेस, पिक्सेल, दिगंतरा और अन्य",
+      "en": "Skyroot, Agnikul, Bellatrix, Dhruva Space, Pixxel, Digantara and others",
+      "ur": "اسکائی روٹ، اگنیکل، بیلٹریکس، دھرووا اسپیس، پکسل، دگنتارا اور دیگر"
+    },
+    "b17.itemlbl.28": {
+      "hi": "--- -",
+      "en": "---",
+      "ur": "--- -"
+    },
+    "b17.itemval.28": {
+      "hi": "",
+      "en": "",
+      "ur": ""
+    },
+    "b17.itemlbl.29": {
+      "hi": "गगनयान प्रगति",
+      "en": "GAGANYAAN PROGRESS",
+      "ur": "گگنیان کا پیش رفت"
+    },
+    "b17.itemval.29": {
+      "hi": "",
+      "en": "",
+      "ur": ""
+    },
+    "b17.itemlbl.30": {
+      "hi": "प्रमुख अंतरिक्ष यान प्रणाली परीक्षण पूरे किए गए",
+      "en": "Major spacecraft system tests completed",
+      "ur": "خلائی جہاز کے نظام کے بڑے ٹیسٹ مکمل"
+    },
+    "b17.itemval.30": {
+      "hi": "3.",
+      "en": "3",
+      "ur": "3"
+    },
+    "b17.itemlbl.31": {
+      "hi": "मिशन",
+      "en": "Mission",
+      "ur": "مشن"
+    },
+    "b17.itemval.31": {
+      "hi": "गगनयान, भारत का पहला स्वदेशी चालक दल वाला कक्षीय मिशन",
+      "en": "Gaganyaan, India's first indigenous crewed orbital mission",
+      "ur": "گگن یان، ہندوستان کا پہلا مقامی عملہ والا مدار مشن"
+    },
+    "b17.itemlbl.32": {
+      "hi": "लक्ष्य",
+      "en": "Target",
+      "ur": "ہدف"
+    },
+    "b17.itemval.32": {
+      "hi": "2027 में चालक दल का मिशन",
+      "en": "Crewed mission in 2027",
+      "ur": "2027 میں عملے کا مشن"
+    },
+    "b17.itemlbl.33": {
+      "hi": "महत्व",
+      "en": "Significance",
+      "ur": "اہمیت"
+    },
+    "b17.itemval.33": {
+      "hi": "भारत को स्वदेशी वाहन से मनुष्यों को कक्षा में भेजने वाला चौथा देश बना देगा",
+      "en": "Will make India the 4th country to launch humans into orbit on an indigenous vehicle",
+      "ur": "ہندوستان کو مقامی گاڑی سے انسانوں کو مدار میں بھیجنے والا چوتھا ملک بنا دے گا"
+    },
+    "b17.itemlbl.34": {
+      "hi": "--- -",
+      "en": "---",
+      "ur": "--- -"
+    },
+    "b17.itemval.34": {
+      "hi": "",
+      "en": "",
+      "ur": ""
+    },
+    "b17.itemlbl.35": {
+      "hi": "विस्तृत 2026 का पाठ",
+      "en": "THE WIDER 2026 CONTEXT",
+      "ur": "وسیع تر 2026 متن"
+    },
+    "b17.itemval.35": {
+      "hi": "",
+      "en": "",
+      "ur": ""
+    },
+    "b17.itemlbl.36": {
+      "hi": "इसरों के अध्यक्ष",
+      "en": "ISRO Chairman",
+      "ur": "اسرو کے چیئرمین"
+    },
+    "b17.itemval.36": {
+      "hi": "डॉ. वी. नारायणन",
+      "en": "Dr V Narayanan",
+      "ur": "ڈاکٹر وی نارائنن"
+    },
+    "b17.itemlbl.37": {
+      "hi": "चंद्रयान-3",
+      "en": "Chandrayaan-3",
+      "ur": "چندریان-3"
+    },
+    "b17.itemval.37": {
+      "hi": "अगस्त 2023 में चंद्रमा के दक्षिणी ध्रुव पर उतरना (वैज्ञानिक विरासत जारी रखना)",
+      "en": "Lunar south pole landing August 2023 (continuing scientific legacy)",
+      "ur": "چاند کے جنوبی قطب پر لینڈنگ اگست 2023 (سائنسی میراث جاری ہے)"
+    },
+    "b17.itemlbl.38": {
+      "hi": "आदित्य-एल1",
+      "en": "Aditya-L1",
+      "ur": "آدتیہ-ایل 1"
+    },
+    "b17.itemval.38": {
+      "hi": "सूर्य-पृथ्वी एल1 बिंदु से कोरोनल अवलोकन जारी रखना",
+      "en": "Continuing coronal observations from Sun-Earth L1 point",
+      "ur": "سورج-زمین ایل 1 نقطہ سے مسلسل کرونال مشاہدات"
+    },
+    "b17.itemlbl.39": {
+      "hi": "मार्स ऑर्बिटर मिशन",
+      "en": "Mars Orbiter Mission",
+      "ur": "مارس آربیٹر مشن"
+    },
+    "b17.itemval.39": {
+      "hi": "2014 मंगल ग्रह पर पहला प्रयास सफलता",
+      "en": "2014 first-attempt Mars success",
+      "ur": "2014 پہلی کوشش مریخ کی کامیابی"
+    },
+    "b17.itemlbl.40": {
+      "hi": "निसार",
+      "en": "NISAR",
+      "ur": "نیسر"
+    },
+    "b17.itemval.40": {
+      "hi": "नासा-आईएसआरओ एसएआर मिशन चालू",
+      "en": "NASA-ISRO SAR mission operational",
+      "ur": "ناسا-آئی ایس آر او ایس اے آر مشن آپریشنل"
+    },
+    "b17.itemlbl.41": {
+      "hi": "एन. जी. एल. वी.",
+      "en": "NGLV",
+      "ur": "این جی ایل وی"
+    },
+    "b17.itemval.41": {
+      "hi": "अगली पीढ़ी के प्रक्षेपण वाहन का विकास चल रहा है",
+      "en": "Next Generation Launch Vehicle development underway",
+      "ur": "اگلی نسل کی لانچ وہیکل کی ترقی جاری ہے"
+    },
+    "b17.itemlbl.42": {
+      "hi": "बीएएस",
+      "en": "BAS",
+      "ur": "بی اے ایس"
+    },
+    "b17.itemval.42": {
+      "hi": "भारतीय अंतरिक्ष स्टेशन लक्ष्य 2035",
+      "en": "Bharatiya Antariksh Station target 2035",
+      "ur": "بھارتیہ انتریکش اسٹیشن کا ہدف 2035"
+    },
+    "b17.itemlbl.43": {
+      "hi": "चंद्रयान-4",
+      "en": "Chandrayaan-4",
+      "ur": "چندریان-4"
+    },
+    "b17.itemval.43": {
+      "hi": "चंद्र नमूना वापसी मिशन की तैयारी जारी",
+      "en": "Lunar sample return mission in preparation",
+      "ur": "قمری نمونے کی واپسی کا مشن تیاری میں"
+    },
+    "b18.q": {
+      "hi": "\"चार नाविक उपग्रह. 200 टन का जोर. अंतरिक्ष में अंतरिक्ष यान को डॉक करने वाला चौथा देश. 118 समझौतों के माध्यम से 83 स्वदेशी तकनीकों का हस्तांतरण. तीन प्रमुख गगनयान प्रणाली परीक्षण. एक ही कैलेंडर वर्ष में एक अंतरिक्ष एजेंसी द्वारा वितरित किया गया। प्रत्येक एक मील का पत्थर होगा। ये एक अंतरिक्ष कार्यक्रम के परिचालन हस्ताक्षर हैं जो आकांक्षा से वितरण, क्षमता से आत्मविश्वास, मिशन से नेतृत्व तक बढ़ गया है।\"",
+      "en": "\"Four NavIC satellites. 200 tonnes of thrust. The fourth country ever to dock spacecraft in space. 83 indigenous technologies transferred through 118 agreements. Three major Gaganyaan system tests. Delivered in a single calendar year by one space agency. Each one alone would be a landmark. Together, they are the operational signature of a space programme that has moved from aspiration to delivery, from capability to confidence, from mission to leadership.\"",
+      "ur": "\"چار نیویک سیٹلائٹ۔ 200 ٹن زور۔ خلا میں خلائی جہاز کو ڈاک کرنے والا چوتھا ملک۔ 118 معاہدوں کے ذریعے 83 مقامی ٹیکنالوجیز منتقل کی گئیں۔ تین بڑے گگن یان سسٹم ٹیسٹ۔ ایک خلائی ایجنسی کے ذریعے ایک ہی کیلنڈر سال میں فراہم کیا گیا۔ ہر ایک اکیلے ایک تاریخی نشان ہوگا۔ یہ ایک خلائی پروگرام کے آپریشنل دستخط ہیں جو اکٹھے امنگوں سے ترسیل، صلاحیت سے اعتماد، مشن سے قیادت کی طرف بڑھے ہیں۔\""
+    },
+    "b18.c": {
+      "hi": "- भारत के 2026 अंतरिक्ष वर्ष के परिचालन अर्थ पर",
+      "en": "— On the operational meaning of India's 2026 space year",
+      "ur": "- ہندوستان کے 2026 خلائی سال کے عملی معنی پر"
+    },
+    "b19": {
+      "hi": "गगनयान-मानव अंतरिक्ष उड़ान की उलटी गिनती",
+      "en": "Gaganyaan — the human spaceflight countdown",
+      "ur": "گگن یان-انسانی خلائی پرواز کی الٹی گنتی"
+    },
+    "b20": {
+      "hi": "तीन प्रमुख गगनयान अंतरिक्ष यान प्रणाली परीक्षण 2026 के दौरान सफलतापूर्वक पूरे किए गए और भारत के पहले स्वदेशी चालक दल के कक्षीय मिशन को सफलतापूर्वक आगे बढ़ाया। गगनयान-गगन (आकाश) और यान (वाहन) का संयोजन करने वाला संस्कृत नाम-भारत का प्रमुख मानव अंतरिक्ष उड़ान कार्यक्रम है, जिसका उद्देश्य एक भारतीय अंतरिक्ष यात्री दल को एक स्वदेशी भारतीय प्रक्षेपण वाहन पर पृथ्वी की निचली कक्षा में लॉन्च करना है। जब यह मिशन पूरा हो जाएगा, तो भारत दुनिया का चौथा देश बन जाएगा जो मनुष्यों को एक स्वदेशी प्रक्षेपण वाहन पर कक्षा में लॉन्च करेगा, जो संयुक्त राज्य अमेरिका (1962), सोवियत संघ/रूस (1961) और चीन (2003) में शामिल हो जाएगा।",
+      "en": "The three major Gaganyaan spacecraft system tests successfully completed during 2026 operationally advance India's first indigenous crewed orbital mission. Gaganyaan — the Sanskrit name combining gagan (sky) and yaan (vehicle) — is India's flagship human spaceflight programme, targeting the launch of an Indian astronaut crew to low Earth orbit on an indigenous Indian launch vehicle. When achieved, the mission will make India only the fourth country in the world to launch humans into orbit on an indigenous launch vehicle, joining the United States (1962), the Soviet Union/Russia (1961), and China (2003).",
+      "ur": "تین بڑے گگن یان خلائی جہاز کے نظام کے ٹیسٹ 2026 کے دوران کامیابی کے ساتھ مکمل ہوئے جو ہندوستان کے پہلے مقامی عملے کے مداری مشن کو عملی طور پر آگے بڑھاتے ہیں۔ گگن یان-سنسکرت کا نام جو کہ گگن (آسمان) اور یان (گاڑی) کو ملاتا ہے-ہندوستان کا فلیگ شپ انسانی خلائی پرواز کا پروگرام ہے، جس کا مقصد ہندوستانی خلاباز عملے کو ایک مقامی ہندوستانی لانچ گاڑی پر زمین کے نچلے مدار میں لانچ کرنا ہے۔ جب یہ مشن حاصل ہو جائے گا تو، ہندوستان دنیا کا صرف چوتھا ملک بن جائے گا جس نے انسانوں کو ایک مقامی لانچ گاڑی پر مدار میں لانچ کیا، جس میں امریکہ (1962)، سوویت یونین/روس (1961)، اور چین (2003) شامل ہوں گے۔"
+    },
+    "b21": {
+      "hi": "गगनयान का समर्थन करने वाला परीक्षण कार्यक्रम परिचालन रूप से किसी भी अंतरिक्ष एजेंसी द्वारा किए जाने वाले सबसे अधिक मांग वाले इंजीनियरिंग अनुक्रमों में से एक है। 2026 के दौरान तीन प्रमुख प्रणाली परीक्षण एक व्यापक अनुक्रम का हिस्सा हैं जिसमें प्रणोदन-चरण योग्यता, चालक दल-मॉड्यूल एकीकरण, पर्यावरण नियंत्रण और जीवन-समर्थन प्रणाली सत्यापन, प्रक्षेपण पलायन प्रणाली परीक्षण, पैराशूट पुनर्प्राप्ति अनुक्रम परीक्षण और कक्षीय-मॉड्यूल इंजीनियरिंग सत्यापन शामिल हैं। प्रत्येक परीक्षण एक बहु-वर्षीय इंजीनियरिंग कार्यक्रम है जिसमें मानव अंतरिक्ष उड़ान की मांग के अनुसार सुरक्षा मार्जिन के साथ मानव चालक दल को ले जाने के लिए आवश्यक पूर्ण परिचालन प्रदर्शन लिफाफा प्रदर्शित करना चाहिए।",
+      "en": "The test programme supporting Gaganyaan is operationally one of the most demanding engineering sequences any space agency undertakes. The three major system tests during 2026 are part of a wider sequence that includes propulsion-stage qualification, crew-module integration, environmental control and life-support system validation, launch escape system testing, parachute recovery sequence testing, and orbital-module engineering verification. Each test is a multi-year engineering programme that must demonstrate the full operational performance envelope required to carry human crew with the safety margins that human spaceflight demands.",
+      "ur": "گگن یان کی حمایت کرنے والا ٹیسٹ پروگرام عملی طور پر کسی بھی خلائی ایجنسی کے زیر انتظام انجینئرنگ کے سب سے زیادہ مطالبہ کرنے والے سلسلے میں سے ایک ہے۔ 2026 کے دوران تین بڑے سسٹم ٹیسٹ ایک وسیع تر ترتیب کا حصہ ہیں جس میں پروپلشن اسٹیج کی اہلیت، عملہ-ماڈیول انضمام، ماحولیاتی کنٹرول اور لائف سپورٹ سسٹم کی توثیق، لانچ ایسکیپ سسٹم کی جانچ، پیراشوٹ ریکوری سیکوینس ٹیسٹنگ، اور آربیٹل-ماڈیول انجینئرنگ کی تصدیق شامل ہیں۔ ہر ٹیسٹ ایک کثیر سالہ انجینئرنگ پروگرام ہے جس میں انسانی عملے کو حفاظتی مارجن کے ساتھ لے جانے کے لیے درکار مکمل آپریشنل کارکردگی لفافے کا مظاہرہ کرنا چاہیے جو انسانی خلائی پرواز کا مطالبہ کرتا ہے۔"
+    },
+    "b22": {
+      "hi": "2026 के दौरान तीन प्रमुख प्रणाली परीक्षणों का सफल समापन इस बात की पुष्टि करता है कि गगनयान कार्यक्रम चालक दल के प्रक्षेपण की दिशा में अपने इच्छित प्रक्षेपवक्र पर आगे बढ़ रहा है। सफल परीक्षणों का क्रम बाद के प्रणालियों-एकीकरण चरण को भी परिचालन रूप से पूरा करता है, जिसमें सभी उप-प्रणालियों को पूर्ण उड़ान-विन्यास अंतरिक्ष यान में इकट्ठा किया जाता है, प्रक्षेपण वाहन पर एकीकृत किया जाता है, और अंत से अंत तक मिशन रिहर्सल के माध्यम से लिया जाता है। जब पहला भारतीय चालक दल अंततः श्रीहरिकोटा में गगनयान वाहन पर चढ़ता है, तो 2026 प्रणाली परीक्षणों में से प्रत्येक ने इंजीनियरिंग नींव में योगदान दिया होगा जो उन्हें सुरक्षित रूप से कक्षा में और वापस ले जाता है।",
+      "en": "The successful completion of three major system tests during 2026 operationally confirms that the Gaganyaan programme is progressing on its intended trajectory toward crewed launch. The sequence of successful tests also operationally feeds the subsequent systems-integration phase, in which all subsystems are assembled into the full flight-configuration spacecraft, integrated on the launch vehicle, and taken through end-to-end mission rehearsal. When the first Indian crew eventually boards the Gaganyaan vehicle at Sriharikota, each of the 2026 system tests will have contributed to the engineering foundation that carries them safely to orbit and back.",
+      "ur": "2026 کے دوران تین بڑے سسٹم ٹیسٹوں کی کامیاب تکمیل عملی طور پر اس بات کی تصدیق کرتی ہے کہ گگن یان پروگرام عملے کے لانچ کی طرف اپنے مطلوبہ راستے پر آگے بڑھ رہا ہے۔ کامیاب ٹیسٹوں کا سلسلہ آپریشنل طور پر بعد کے سسٹم-انضمام کے مرحلے کو بھی فراہم کرتا ہے، جس میں تمام ذیلی نظاموں کو مکمل فلائٹ کنفیگریشن خلائی جہاز میں جمع کیا جاتا ہے، لانچ گاڑی پر مربوط کیا جاتا ہے، اور مشن کی ریہرسل کے ذریعے لیا جاتا ہے۔ جب پہلا ہندوستانی عملہ بالآخر سری ہری کوٹا میں گگن یان گاڑی میں سوار ہوتا ہے، تو 2026 کے سسٹم ٹیسٹوں میں سے ہر ایک انجینئرنگ فاؤنڈیشن میں حصہ ڈالتا ہے جو انہیں بحفاظت مدار اور پیچھے لے جاتا ہے۔"
+    },
+    "b23": {
+      "hi": "व्यापक प्रक्षेपवक्र-2026 भारत को किस स्थान पर परिचालन के लिए खड़ा करता है",
+      "en": "The wider trajectory — what 2026 operationally positions India for",
+      "ur": "وسیع تر رفتار-جو 2026 میں عملی طور پر ہندوستان کو پوزیشن میں رکھتی ہے"
+    },
+    "b24": {
+      "hi": "पांच प्रमुख 2026 उपलब्धियां एक व्यापक प्रक्षेपवक्र के भीतर बैठती हैं जो भारत को अपने अंतरिक्ष इतिहास में सबसे परिणामी दशकों में से एक के लिए परिचालन रूप से स्थिति में रखती हैं। अगस्त 2023 में चंद्रयान-3 के चंद्र दक्षिण ध्रुव पर उतरने से भारत चंद्रमा के दक्षिण ध्रुव क्षेत्र में सॉफ्ट-लैंडिंग करने वाला पहला देश बन गया। सितंबर 2023 में लॉन्च किया गया आदित्य-एल1, सूर्य-पृथ्वी एल1 लैग्रेंज बिंदु से सौर अवलोकन डेटा प्रदान करना जारी रखता है। नासा-आईएसआरओ एसएआर (निसार) मिशन, एक ऐतिहासिक द्वीपक्षीय पृथ्वी-अवलोकन सहयोग, अब परिचालन रूप से अभूतपूर्व भूमि-विकृति और बायोमास-परिवर्तन डेटा प्रदान कर रहा है।",
+      "en": "The five headline 2026 achievements sit within a wider trajectory that operationally positions India for one of the most consequential decades in its space history. Chandrayaan-3's lunar south pole landing in August 2023 made India the first country ever to soft-land at the Moon's south polar region. Aditya-L1, launched in September 2023, continues to deliver solar observation data from the Sun-Earth L1 Lagrange point. The NASA-ISRO SAR (NISAR) mission, a landmark bilateral earth-observation collaboration, is now operationally delivering unprecedented land-deformation and biomass-change data.",
+      "ur": "پانچ سرخی 2026 کی کامیابیاں ایک وسیع تر راستے پر بیٹھتی ہیں جو ہندوستان کو اس کی خلائی تاریخ کی سب سے زیادہ نتیجہ خیز دہائیوں میں سے ایک کے لیے عملی طور پر پوزیشن میں رکھتی ہیں۔ اگست 2023 میں چندریان-3 کے قمری جنوبی قطب پر لینڈنگ نے ہندوستان کو چاند کے جنوبی قطبی علاقے میں سافٹ لینڈنگ کرنے والا پہلا ملک بنا دیا۔ ستمبر 2023 میں لانچ کیا گیا آدتیہ-ایل 1، سورج-زمین ایل 1 لگرینج پوائنٹ سے شمسی مشاہدے کا ڈیٹا فراہم کرنا جاری رکھے ہوئے ہے۔ ناسا-آئی ایس آر او ایس اے آر (این آئی ایس اے آر) مشن، جو زمین کے مشاہدے کے لیے ایک تاریخی دو طرفہ تعاون ہے، اب عملی طور پر بے مثال زمینی اخترتی اور بائیو ماس تبدیلی کا ڈیٹا فراہم کر رہا ہے۔"
+    },
+    "b25": {
+      "hi": "आगे देखते हुए, भारतीय अंतरिक्ष स्टेशन (बीएएस) को 2035 के लिए भारत के स्वदेशी चालक दल वाले अंतरिक्ष स्टेशन के रूप में लक्षित किया गया है। चंद्रयान-4 चंद्र नमूने की वापसी का प्रयास करेगा। मंगल ऑर्बिटर मिशन-2 और वीनस ऑर्बिटर मिशन योजना पाइपलाइन में हैं। अगली पीढ़ी का प्रक्षेपण वाहन (एनजीएलवी) एलवीएम3 को सफल बनाएगा और भारी-भार वाले मिशनों का समर्थन करेगा जिनकी बीएएस और चंद्र कार्यक्रमों को आवश्यकता है। दूसरी पीढ़ी के एनएवीआईसी नक्षत्र को उत्तरोत्तर तैनात किया जा रहा है। और आईएन-स्पेस प्राधिकरण के तहत निजी अंतरिक्ष पारिस्थितिकी तंत्र का विस्तार जारी है, जिसमें भारतीय निजी कंपनियां अब प्रक्षेपण सेवाओं, उपग्रह निर्माण, पृथ्वी अवलोकन और विशेष अंतरिक्ष क्षेत्र सेवाओं में सक्रिय हैं।",
+      "en": "Looking ahead, the Bharatiya Antariksh Station (BAS) is targeted for 2035 as India's indigenous crewed space station. Chandrayaan-4 will attempt lunar sample return. The Mars Orbiter Mission-2 and the Venus Orbiter Mission are in the planning pipeline. The Next Generation Launch Vehicle (NGLV) will succeed the LVM3 and support the heavy-lift missions that BAS and lunar programmes require. The second-generation NavIC constellation continues to be progressively deployed. And the private space ecosystem under IN-SPACe authorisation continues to expand, with Indian private companies now active across launch services, satellite manufacturing, earth observation, and specialised space-sector services.",
+      "ur": "آگے دیکھتے ہوئے، بھارتیہ انٹارکش اسٹیشن (بی اے ایس) کو 2035 کے لیے ہندوستان کے مقامی عملے والے خلائی اسٹیشن کے طور پر ہدف بنایا گیا ہے۔ چندریان-4 قمری نمونے کی واپسی کی کوشش کرے گا۔ مارس آربٹر مشن-2 اور وینس آربٹر مشن منصوبہ بندی کے دائرے میں ہیں۔ نیکسٹ جنریشن لانچ وہیکل (این جی ایل وی) ایل وی ایم 3 کو کامیاب بنائے گی اور بھاری لفٹ مشنوں کی حمایت کرے گی جن کی بی اے ایس اور قمری پروگراموں کو ضرورت ہے۔ دوسری نسل کے نیویک برج کو بتدریج تعینات کیا جا رہا ہے۔ اور ان-اسپیس اجازت کے تحت نجی خلائی ماحولیاتی نظام میں توسیع جاری ہے، ہندوستانی نجی کمپنیاں اب لانچ سروسز، سیٹلائٹ مینوفیکچرنگ، ارتھ آبزرویشن، اور خصوصی خلائی شعبے کی خدمات میں سرگرم ہیں۔"
+    },
+    "b26": {
+      "hi": "वर्ष की अंत की समीक्षा में दर्ज की गई 2026 की उपलब्धियों में से प्रत्येक इस व्यापक प्रक्षेपवक्र को कार्यात्मक रूप से प्रदान करती है। नाविक की बहाली भारतीय नौवहन बुनियादी ढांचे को गहरा करती है। 200 टन का इंजन परीक्षण एन. जी. एल. वी. की आवश्यक प्रणोदन क्षमता को आगे बढ़ाता है। स्पाडेक्स परिचालन रूप से डॉकिंग क्षमता को खोलता है जिस पर बी. ए. एस., चंद्रयान-4 और भविष्य के अंतरग्रहीय मिशन सभी निर्भर करते हैं। 118 प्रौद्योगिकी-हस्तांतरण समझौते औद्योगिक पारिस्थितिकी तंत्र को गहरा करते हैं जिस पर भविष्य का पूरा प्रक्षेपवक्र टिका होता है। और गगनयान प्रणाली परीक्षण उस विशिष्ट मिशन को कार्यात्मक रूप से आगे बढ़ाते हैं जो उन देशों के विशेष क्लब में भारत के प्रवेश को चिह्नित करेगा जिन्होंने मनुष्यों को अपने वाहनों पर कक्षा में लॉन्च किया है।",
+      "en": "Each of the 2026 achievements captured in the Year End Review operationally feeds this wider trajectory. NavIC's restoration deepens Indian navigation infrastructure. The 200-tonne engine test advances the propulsion capability the NGLV requires. SpaDeX operationally unlocks the docking capability the BAS, Chandrayaan-4, and future interplanetary missions all depend on. The 118 technology-transfer agreements deepen the industrial ecosystem the entire future trajectory rests on. And the Gaganyaan system tests operationally advance the specific mission that will mark India's entry into the exclusive club of nations that have launched humans into orbit on their own vehicles.",
+      "ur": "سال کے آخر میں ہونے والے جائزے میں حاصل کی گئی 2026 کی کامیابیوں میں سے ہر ایک کامیابی عملی طور پر اس وسیع تر راستے کو فراہم کرتی ہے۔ نیویک کی بحالی ہندوستانی نیویگیشن کے بنیادی ڈھانچے کو گہرا کرتی ہے۔ 200 ٹن کے انجن کا تجربہ این جی ایل وی کی درکار پروپلشن صلاحیت کو آگے بڑھاتا ہے۔ اسپا ڈیکس آپریشنل طور پر ڈاکنگ کی صلاحیت کو کھولتا ہے جس پر بی اے ایس، چندریان-4، اور مستقبل کے بین الکلیاتی مشنوں کا انحصار ہے۔ 118 ٹیکنالوجی منتقلی کے معاہدے صنعتی ماحولیاتی نظام کو گہرا کرتے ہیں جس پر مستقبل کا پورا راستہ منحصر ہے۔ اور گگن یان نظام ٹیسٹ آپریشنل طور پر مخصوص مشن کو آگے بڑھاتے ہیں جو ہندوستان کے ان ممالک کے خصوصی کلب میں داخلے کو نشان زد کرے گا جنہوں نے انسانوں کو اپنی گاڑیوں پر مدار میں بھیجا ہے۔"
+    },
+    "b27": {
+      "hi": "यह क्या संकेत देता है",
+      "en": "What it signals",
+      "ur": "یہ کیا اشارہ کرتا ہے"
+    },
+    "b28": {
+      "hi": "भारत के अंतरिक्ष कार्यक्रम के लिए, 2026 वर्ष की अंतिम समीक्षा परिचालन रूप से पुष्टि करती है कि पिछले बारह महीने भारतीय अंतरिक्ष अनुसंधान संगठन के छह दशक के इतिहास में सबसे परिणामी वर्षों में से एक हैं-एक ही कैलेंडर वर्ष में नौवहन संप्रभुता, प्रणोदन क्षमता, डॉकिंग निपुणता, औद्योगिक-पारिस्थितिकी तंत्र को गहरा करना और मानव-अंतरिक्ष उड़ान की प्रगति प्रदान करना। भारत की रणनीतिक स्वायत्तता के लिए, संयुक्त उपलब्धियां-एनएवीआईसी संप्रभुता, भारी-लिफ्ट प्रणोदन, डॉकिंग क्षमता और स्वदेशी चालक दल-मिशन की तैयारी-परिचालन रूप से रणनीतिक बुनियादी ढांचे को प्रदान करती है जो भारत को बाहरी निर्भरता के बिना अपनी अंतरिक्ष महत्वाकांक्षाओं को आगे बढ़ाने के लिए आवश्यक है। भारत के औद्योगिक पारिस्थितिकी तंत्र के लिए, 118 समझौतों के माध्यम से भारतीय उद्योग को हस्तांतरित 83 स्वदेशी प्रौद्योगिकियां व्यापक भारतीय अर्थव्यवस्था में वाणिज्यिक-क्षेत्र की क्षमता में इसरो के अनुसंधान निवेश को परिचालन रूप से विस्तारित करती हैं। भारत की वैश्विक स्थिति के लिए, चार-देशी स्वायत्त क्लब की सदस्यता के लिए भारत के सामरिक रूप से परिचालन क्षमता वाले देशों के बीच इस बात की पुष्टि करती है कि भारत के लिए 2026, जो कि रणनीतिक रूप से भारत के अंतरिक्ष क्षेत्र की क्षमता को बढ़ाने के लिए भारत के सामरिक पैमाने पर रणनीतिक रूप से सक्षम",
+      "en": "For India's space programme, the 2026 Year End Review operationally confirms that the past twelve months represent one of the most consequential years in ISRO's six-decade history — delivering navigation sovereignty, propulsion capability, docking mastery, industrial-ecosystem deepening, and human-spaceflight progress in a single calendar year. For India's strategic autonomy, the combined achievements — NavIC sovereignty, heavy-lift propulsion, docking capability, and indigenous crewed-mission readiness — operationally deliver the strategic infrastructure India requires to pursue its space ambitions without external dependency. For India's industrial ecosystem, the 83 indigenous technologies transferred to Indian industry through 118 agreements operationally extend ISRO's research investment into commercial-sector capability across the broader Indian economy. For India's global space standing, membership of the exclusive four-country autonomous docking club operationally positions India among the handful of nations operating at the technological frontier of space capability. For India's Viksit Bharat 2047 trajectory, the space sector's 2026 performance operationally confirms that this strategic sector is on course to deliver the sovereign capability, the strategic depth, and the industrial scale that the Viksit Bharat framework requires.",
+      "ur": "ہندوستان کے خلائی پروگرام کے لیے، 2026 کا سالانہ اختتامی جائزہ عملی طور پر اس بات کی تصدیق کرتا ہے کہ پچھلے بارہ ماہ اسرو کی چھ دہائی کی تاریخ کے سب سے زیادہ نتیجہ خیز سالوں میں سے ایک ہیں-نیویگیشن خودمختاری، پروپلشن کی صلاحیت، ڈاکنگ مہارت، صنعتی-ماحولیاتی نظام کو گہرا کرنا، اور ایک ہی کیلنڈر سال میں انسانی-خلائی پرواز کی ترقی۔ ہندوستان کی اسٹریٹجک خود مختاری کے لیے، مشترکہ کامیابیاں-نیویک خودمختاری، ہیوی لفٹ پروپلشن، ڈاکنگ کی صلاحیت، اور مقامی عملے کے مشن کی تیاری-آپریشنل طور پر اسٹریٹجک انفراسٹرکچر کو فراہم کرتی ہیں جس کی ہندوستان کو بیرونی انحصار کے بغیر اپنے خلائی عزائم کو آگے بڑھانے کی ضرورت ہے۔ ہندوستان کے صنعتی ماحولیاتی نظام کے لیے، 118 معاہدوں کے ذریعے ہندوستانی صنعت کو منتقل کی گئی 83 مقامی ٹیکنالوجیز وسیع تر ہندوستانی معیشت میں تجارتی شعبے کی صلاحیت میں اسرو کی تحقیقی سرمایہ کاری کو عملی طور پر بڑھاتی ہیں۔ ہندوستان کی عالمی حیثیت کے لیے، چار ملکی خصوصی خود مختار کلب کی رکنیت، ہندوستان کے وکیت کے صنعتی میدان کی گہرائی 2026، اسٹریٹجک صلاحیت کی تصدیق کرتی ہے۔"
+    },
+    "b29": {
+      "hi": "भारत की नौवहन संप्रभुता को बहाल करने वाले चार परिचालन नाविक उपग्रहों से लेकर भारत की अगली पीढ़ी के मिशनों के लिए प्रणोदन सीढ़ी खोलने वाले 200 टन के थ्रस्ट इंजन तक। चार देशों के स्वायत्त डॉकिंग क्लब में भारत के स्पाडेक्स प्रवेश से लेकर भारतीय औद्योगिक क्षमता में इसरो के अनुसंधान का विस्तार करने वाले 118 प्रौद्योगिकी-हस्तांतरण समझौतों तक। तीन प्रमुख गगनयान प्रणाली परीक्षणों से भारत को अपने पहले स्वदेशी चालक दल के कक्षीय मिशन की ओर बढ़ते हुए व्यापक प्रक्षेपवक्र तक ले जाता है जो 2035 में भारतीय अंतरिक्ष स्टेशन के लिए भारत को स्थान देता है, चंद्रयान-4 चंद्र नमूना वापसी, और अंतरग्रहीय, गहरे अंतरिक्ष और चालक दल-अन्वेषण महत्वाकांक्षाओं का पूरा समूह, जो भारत के अंतरिक्ष कार्यक्रम ने परिचालन रूप से खुद को प्रतिबद्ध किया है। 2026 वर्ष की अंतिम समीक्षा में भारत के अंतरिक्ष कार्यक्रम में जो कुछ भी हो रहा है उसे दर्शाया गया हैः रणनीतिक क्षमता, औद्योगिक स्वायत्तता, मिट्टी की गहराई और एक भारतीय अंतरिक्ष मिशन की गहराई। ये एक ऐसी उपलब्धि है जो अब भारतीय अंतरिक्ष में एक बीसवीं सदी से एक भारतीय अंतरिक्ष मिशन की तैयारी की पुष्टि करती है।",
+      "en": "From four operational NavIC satellites restoring India's navigation sovereignty to the 200-tonne thrust engine opening the propulsion ladder for India's next generation of missions. From India's SpaDeX entry into the elite four-country autonomous docking club to the 118 technology-transfer agreements extending ISRO's research into Indian industrial capability. From the three major Gaganyaan system tests advancing India toward its first indigenous crewed orbital mission to the wider trajectory that positions India for the Bharatiya Antariksh Station in 2035, Chandrayaan-4 lunar sample return, and the full suite of interplanetary, deep-space, and crewed-exploration ambitions that India's space programme has operationally committed itself to. The 2026 Year End Review captures everything India's space programme has been building toward: sovereign capability, strategic autonomy, industrial depth, and the readiness to place an Indian in orbit on an Indian rocket from Indian soil. These are the numbers that matter. This is the year that mattered. And this is the space programme that operationally confirms, achievement by achievement, mission by mission, test by test, that India is now operationally among the leading space powers of the twenty-first century.",
+      "ur": "ہندوستان کی نیویگیشن خودمختاری کو بحال کرنے والے چار آپریشنل نیویک سیٹلائٹس سے لے کر 200 ٹن کے تھرسٹ انجن تک جو ہندوستان کی اگلی نسل کے مشنوں کے لیے پروپلشن سیڑھی کھولتا ہے۔ ایلیٹ چار ملکی خود مختار ڈاکنگ کلب میں ہندوستان کے اسپا ڈیکس کے داخلے سے لے کر 118 ٹیکنالوجی منتقلی معاہدوں تک جو اسرو کی تحقیق کو ہندوستانی صنعتی صلاحیت میں توسیع دیتے ہیں۔ تین بڑے گگن یان سسٹم ٹیسٹوں سے لے کر ہندوستان کو اپنے پہلے مقامی عملے کے مداری مشن کی طرف وسیع تر راستے کی طرف لے جانا جو 2035 میں ہندوستان کو بھارتیہ انٹارکش اسٹیشن کے لیے پوزیشن دیتا ہے، چندریان-4 قمری نمونے کی واپسی، اور بین الکلیاتی، گہری خلا، اور عملے کی تلاش کے عزائم کا مکمل مجموعہ جس کے لیے ہندوستان کے خلائی پروگرام نے عملی طور پر خود کو وقف کیا ہے۔ 2026 کے اختتامی جائزے میں ہندوستان کے خلائی پروگرام کی طرف تعمیر کی جانے والی ہر چیز کو دکھایا گیا ہے: اسٹریٹجک صلاحیت، صنعتی خود مختاری، مٹی کی گہرائی اور ہندوستانی خلائی مشن کی طرف سے ہندوستانی خلائی طاقتوں کی تیاری، یہ ایک اکیسویں صدی کے ذریعے ایک عملی کامیابی ہے۔"
+    }
+  }
+}
